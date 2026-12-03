@@ -1,0 +1,11 @@
+import makeWASocket from './lib/Socket/index.js';
+export * from './WAProto/index.js';
+export * from './lib/Utils/index.js';
+export * from './lib/Types/index.js';
+export * from './lib/Defaults/index.js';
+export * from './lib/WABinary/index.js';
+export * from './lib/WAM/index.js';
+export * from './lib/WAUSync/index.js';
+export * from './lib/Store/index.js';
+export { makeWASocket };
+export default makeWASocket;
